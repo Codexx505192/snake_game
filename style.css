@@ -51,7 +51,7 @@ body{
 }
 
 .controls{
-    display: flex;
+    display: none;
     justify-content: space-between;
     align-items: center;
     gap: 5px;
